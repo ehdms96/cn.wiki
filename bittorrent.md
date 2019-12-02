@@ -6,7 +6,7 @@
 
 <img width="386" alt="디자인" src="https://user-images.githubusercontent.com/53773223/69931415-7da45780-150a-11ea-9c7a-9f9bd71c19c9.png">
 
-- 이번과제에서는 tracker가 따로 존재하지 않는다. 주어진 configuration.txt 파일을 통해 시작과 동시에 정보는 알 수 있다
+- 그림과 달리 이번과제에서는 tracker가 따로 존재하지 않는다. 주어진 configuration.txt 파일을 통해 시작과 동시에 정보는 알 수 있다
 - 5명의 피어가 있다 (1명의 seeder + 4명의 leeches)
 - 청크는 10KB로 나뉘어져 있고 최대 3개의 청크가 업로드와 다운로드 스레드 사이에서 오고간다
 - 모든 피어들이 모든파일의 청크를 받아 시더가 될 때까지 청크의 교환이 반복된다
